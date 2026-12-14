@@ -260,6 +260,20 @@
       "when": 1795698899314,
       "tag": "0036_fn_dre_feegow_total_sem_repasse",
       "breakpoints": true
+    },
+    {
+      "idx": 37,
+      "version": "7",
+      "when": 1797250859028,
+      "tag": "0037_require_authorized_profile_for_shared_data",
+      "breakpoints": true
+    },
+    {
+      "idx": 38,
+      "version": "7",
+      "when": 1797250919076,
+      "tag": "0038_finish_unit_professional_access_restrictions",
+      "breakpoints": true
     }
   ]
 }
